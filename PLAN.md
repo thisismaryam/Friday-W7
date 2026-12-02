@@ -15,11 +15,11 @@
 
 ### The five questions I will ask the database
 
-1. Which tasks are not done yet?
-2. Which tasks did I finish this week?
-3. What are the last 20 messages of this chat, oldest first?
-4. How many chats did I start?
-5. What did I say in this chat, and when?
+What was the last project I worked on, and what progress did I make?
+What problems or errors did I encounter recently?
+What tasks did I plan to complete but haven't finished yet?
+What instructions or advice did I receive from my teacher?
+What tools, technologies, and programming languages did I use this week?
 
 (SQL guesses for these go under them in step 2, next to the schema drawing.)
 
@@ -28,3 +28,6 @@
 - After a restart, `GET /tasks` still lists yesterday's tasks.
 - After a restart, `GET /chats/{id}/messages` still shows the last messages of that chat.
 - A task titled `x' OR '1'='1` is stored as plain text and `list_tasks` returns exactly what was added.
+
+
+#adding changes to the file so i can commit 
